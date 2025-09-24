@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rock Paper Scissors</title>
+  <!-- Link to external CSS file -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Navigation Bar -->
+  <nav>
+    <h1>Rock Paper Scissors</h1>
+  </nav>
+
+  <!-- Player Choices Section -->
+  <div id="choices">
+    <div class="choice" id="rock">
+      <img src="./image/rock.png" alt="rock">
+    </div>
+    <div class="choice" id="paper">
+      <img src="./image/paper.png" alt="paper">
+    </div>
+    <div class="choice" id="scissor">
+      <img src="./image/scissors.png" alt="scissors">
+    </div>
+  </div>
+
+  <!-- Score Card Section -->
+  <div id="score-card">
+    <div id="scores">
+      <!-- Player Score -->
+      <div class="score">
+        <p class="myScore-text">0</p>
+        <p>You</p>
+      </div>
+      <!-- Computer Score -->
+      <div class="score">
+        <p class="compScore-text">0</p>
+        <p>Comp</p>
+      </div>
+    </div>
+
+    <!-- Result Display -->
+    <div id="result">
+      <p id="msg">Pick your move</p>
+    </div>
+  </div>
+
+  <!-- Link to external JS file -->
+  <script src="script.js"></script>
+</body>
+
+</html>
